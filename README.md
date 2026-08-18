@@ -39,6 +39,31 @@ This app predicts patient recovery risk using logistic regression and provides i
   - Confusion Matrix
   - ROC Curve
   - Classification Report
+  
+---
+##📂 Project Structure
+
+Healthcare-Risk-Stratification-App/
+├── patients.csv          # Dataset
+├── risk_model.py         # Model training + saving
+├── risk_model.pkl        # Saved trained model
+├── risk.py               # Streamlit app
+├── requirements.txt      # Dependencies
+└── README.md             # Documentation
+---
+🚀 Future Improvements
+Add more patient features for better accuracy
+
+Try advanced ML models (Random Forest, XGBoost)
+
+Improve UI/UX
+
+Deploy with Docker
+
+API integration for hospital systems
+
+👩‍💻 Developer
+##jatin parashar
 
 
 
