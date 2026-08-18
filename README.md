@@ -1,8 +1,5 @@
 # healthcare-risk-prediction-app
-The Healthcare Risk Stratification App is a data‑driven application designed to support predictive healthcare analytics and patient outcome assessment. Built with Python, scikit‑learn, and Streamlit
-# Healthcare Risk Stratification App
-
-A machine learning project built during the **Tutedude Data Analyst Course**.  
+The Healthcare Risk Stratification App is a data‑driven application designed to support predictive healthcare analytics and patient outcome assessment. Built with Python, scikit‑learn, and Streamlit. 
 This app predicts patient recovery risk using logistic regression and provides interactive visualization via **Streamlit**.
 
 ---
