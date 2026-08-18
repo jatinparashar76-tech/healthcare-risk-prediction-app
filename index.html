@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart AI Product Review Analyzer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<div class="header">
+
+<div>
+
+<h1>
+🤖 Smart AI Product Review Analyzer
+</h1>
+
+<p>
+Product Categorization & Sentiment Analysis using Machine Learning
+</p>
+
+</div>
+
+<div class="badge">
+
+<i class="fa-solid fa-brain"></i>
+
+AI Powered
+
+</div>
+
+</div>
+
+
+
+<div class="dashboard">
+
+
+
+<!-- LEFT CARD -->
+
+<div class="card left-card">
+
+<h2>
+
+<i class="fa-solid fa-pen"></i>
+
+Enter Product Review
+
+</h2>
+
+<p>
+
+Write your product review below and let AI analyze it.
+
+</p>
+
+<form action="/predict" method="POST">
+
+<textarea
+
+name="review"
+
+placeholder="Example : This phone has amazing camera quality and battery backup."
+
+required>{{ review if review else '' }}</textarea>
+
+<button>
+
+<i class="fa-solid fa-wand-magic-sparkles"></i>
+
+Analyze with AI
+
+</button>
+
+</form>
+
+<div class="bottom-icons">
+
+<div>
+
+<i class="fa-solid fa-shield-halved"></i>
+
+Secure
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-bolt"></i>
+
+Fast
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-microchip"></i>
+
+Machine Learning
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- RIGHT CARD -->
+
+<div class="card">
+
+<h2>
+
+<i class="fa-solid fa-chart-line"></i>
+
+AI Analysis Report
+
+</h2>
+
+{% if prediction %}
+
+<div class="report">
+
+<div class="box">
+
+<h4>
+
+📝 Review
+
+</h4>
+
+<p>
+
+{{ review }}
+
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="box">
+
+<h4>
+
+😊 Sentiment
+
+</h4>
+
+<p class="{{ prediction|lower }}">
+
+{{ prediction }}
+
+</p>
+
+</div>
+
+<div class="box">
+
+<h4>
+
+📦 Category
+
+</h4>
+
+<p>
+
+{{ category }}
+
+</p>
+
+</div>
+
+<div class="box">
+
+<h4>
+
+📊 Confidence
+
+</h4>
+
+<p>
+
+{{ confidence }} %
+
+</p>
+
+</div>
+
+<div class="box">
+
+    <h4>⭐ Recommendation</h4>
+
+    <p>{{ recommendation }}</p>
+
+</div>
+
+<div class="box">
+
+    <h4>⚡ Processing Time</h4>
+
+    <p>{{ processing_time }} sec</p>
+
+</div>
+
+<div class="box">
+
+    <h4>🤖 Machine Learning Model</h4>
+
+    <p>{{ model_name }}</p>
+
+</div>
+
+</div>
+
+<div class="box">
+
+<h4>
+
+🤖 AI Summary
+
+</h4>
+
+<p>{{ summary }}</p>
+
+</div>
+
+<div class="footer-box">
+
+<div>
+
+<i class="fa-solid fa-robot"></i>
+
+TF-IDF + Logistic Regression
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-circle-check"></i>
+
+Analysis Completed
+
+</div>
+
+</div>
+
+</div>
+
+{% else %}
+
+<div class="empty">
+
+<i class="fa-solid fa-chart-simple"></i>
+
+<h3>
+
+Your AI Analysis Report will appear here.
+
+</h3>
+
+<p>
+
+Enter a review and click
+
+<b>Analyze with AI</b>
+
+</p>
+
+</div>
+
+{% endif %}
+
+</div>
+
+</div>
+
+<footer>
+
+<div style="font-size:18px;font-weight:600;">
+
+🤖 Smart AI Product Review Analyzer
+
+</div>
+
+<div style="margin-top:8px;">
+
+Developed by <b>Manasvi Vats</b>
+
+</div>
+
+<div style="margin-top:5px;">
+
+B.Tech Artificial Intelligence | Machine Learning Capstone Project
+
+</div>
+
+</footer>
+
+</div>
+
+</body>
+
+</html>
